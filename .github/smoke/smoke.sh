@@ -85,9 +85,11 @@ for mode in no yes; do
   tap_frac gnl_main_today_picker 0.3 0.4; sleep 3
   shot edit-new-$mode 1
   tap_text "$T_WORK"; tap_text "$T_SPORT"
+  swipe_up; swipe_up; sleep 1
   type_in gnl_edit_note "Bugun guzel bir gundu, kosuya ciktim"
   hide_kb
   shot edit-typed-$mode 1
+  swipe_down; swipe_down; sleep 1
   # time dialog: type 08:30
   tap_id gnl_edit_time_pill; shot time-dialog-$mode 2
   type_in gnl_edit_time_hour "08"
@@ -96,7 +98,7 @@ for mode in no yes; do
   tap_id gnl_edit_time_save; sleep 1
   log "time pill: $(text_of gnl_edit_time_text)"
   # custom tag
-  swipe_up; sleep 1
+  swipe_up; swipe_up; sleep 1
   tap_text "$T_NEW"; sleep 2; shot tag-dialog-$mode 1
   type_in gnl_edit_tag_input "Kahve"
   hide_kb; tap_id gnl_edit_tag_add; sleep 1
@@ -110,6 +112,7 @@ for mode in no yes; do
   shot today-one-$mode 2
   # an entry two days ago, mood "Bad"
   adb shell am start -W -n $P/.ui.EditActivity --es gnl_date $TWO_AGO --ei gnl_mood 2 >> $OUT/steps.txt 2>&1; sleep 3
+  swipe_up; swipe_up; sleep 1
   type_in gnl_edit_note "Yorucu bir gun"
   hide_kb
   tap_id gnl_edit_save; sleep 3
@@ -121,12 +124,19 @@ for mode in no yes; do
   tap_id gnl_main_hint_close; sleep 1
   # unsaved changes dialog
   adb shell am start -W -n $P/.ui.EditActivity --ei gnl_mood 4 >> $OUT/steps.txt 2>&1; sleep 3
+  swipe_up; swipe_up; sleep 1
+  type_in gnl_edit_note "x"
+  hide_kb
   adb shell input keyevent 4; sleep 2; shot discard-dialog-$mode 1
   tap_id gnl_edit_confirm_ok; sleep 2
   # open an entry, delete dialog
-  tap_frac gnl_main_today_list 0.5 0.12; sleep 3; shot edit-existing-$mode 1
+  swipe_up; sleep 1
+  if [ $mode = yes ]; then tap_text "Kötü"; else tap_text "Bad"; fi
+  sleep 3; shot edit-existing-$mode 1
+  log "existing note: $(text_of gnl_edit_note)"
   tap_id gnl_edit_delete; shot delete-dialog-$mode 2
-  tap_id gnl_edit_confirm_cancel; sleep 1; adb shell input keyevent 4; sleep 2
+  tap_id gnl_edit_confirm_cancel; sleep 1; tap_id gnl_edit_close; sleep 2
+  swipe_down; sleep 1
   # calendar + stats tabs
   tap_id gnl_main_tab_calendar; shot calendar-$mode 3
   swipe_up; shot calendar2-$mode 2; swipe_down
@@ -172,4 +182,4 @@ adb logcat -d '*:E' > $OUT/errors.txt
 adb logcat -d > $OUT/full.txt
 echo "--- crash buffer ---"; head -150 $OUT/crash.txt
 grep -iE "gunluk|AndroidRuntime|FATAL" $OUT/full.txt | head -80
-cat $OUT/steps.txt | grep -E "typed|pill|NOT FOUND|OK screen|MISSING|tap"
+cat $OUT/steps.txt | grep -E "typed|pill|note|NOT FOUND|OK screen|MISSING|tap"

@@ -295,7 +295,7 @@ class MainActivity : GnlBaseActivity() {
         val under = GradientDrawable().apply {
             shape = GradientDrawable.RECTANGLE
             cornerRadius = gnlDpf(999f)
-            setColor(gnlAlpha(gnlColor(android.R.attr.colorBackground, Color.WHITE), 0.78f))
+            setColor(gnlAlpha(gnlColor(android.R.attr.colorBackground, Color.WHITE), 0.92f))
         }
         return LayerDrawable(arrayOf(under, GnlGlass.pill(this)))
     }
