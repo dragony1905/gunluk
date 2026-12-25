@@ -127,7 +127,7 @@ class GnlWeekdayBars @JvmOverloads constructor(
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
-        if (pendingAnimate) {
+        if (pendingAnimate && width > 0) {
             pendingAnimate = false
             startGrow()
         }
@@ -146,6 +146,11 @@ class GnlWeekdayBars @JvmOverloads constructor(
     }
 
     override fun onDraw(canvas: Canvas) {
+        // Data set while the page was hidden (no size yet): start once it is really drawn.
+        if (pendingAnimate && isAttachedToWindow && width > 0) {
+            pendingAnimate = false
+            post { startGrow() }
+        }
         super.onDraw(canvas)
         val n = max(values.size, labels.size)
         if (n == 0) return

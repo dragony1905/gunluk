@@ -123,7 +123,7 @@ class GnlMoodChart @JvmOverloads constructor(
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
-        if (pendingAnimate) {
+        if (pendingAnimate && width > 0) {
             pendingAnimate = false
             startReveal()
         }
@@ -307,6 +307,11 @@ class GnlMoodChart @JvmOverloads constructor(
     /* ---------------- Drawing ---------------- */
 
     override fun onDraw(canvas: Canvas) {
+        // Data set while the page was hidden (no size yet): start once it is really drawn.
+        if (pendingAnimate && isAttachedToWindow && width > 0) {
+            pendingAnimate = false
+            post { startReveal() }
+        }
         super.onDraw(canvas)
         if (geometryDirty) rebuild()
         if (plot.width() <= 0f || plot.height() <= 0f) return

@@ -111,7 +111,7 @@ class GnlMoodBars @JvmOverloads constructor(
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
-        if (pendingAnimate) {
+        if (pendingAnimate && width > 0) {
             pendingAnimate = false
             startGrow()
         }
@@ -130,6 +130,11 @@ class GnlMoodBars @JvmOverloads constructor(
     }
 
     override fun onDraw(canvas: Canvas) {
+        // Data set while the page was hidden (no size yet): start once it is really drawn.
+        if (pendingAnimate && isAttachedToWindow && width > 0) {
+            pendingAnimate = false
+            post { startGrow() }
+        }
         super.onDraw(canvas)
         val total = counts.sum()
         val maxC = counts.maxOrNull() ?: 0

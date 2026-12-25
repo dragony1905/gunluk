@@ -174,7 +174,7 @@ done
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1; sleep 3
 pin 1234; sleep 2
 adb shell am start -W -n $P/.ui.SettingsActivity >> $OUT/steps.txt 2>&1; sleep 3
-tap_text "Deneme bildirimi gönder"; sleep 2
+swipe_up; sleep 1; tap_text "Deneme bildirimi gönder"; sleep 2
 adb shell cmd statusbar expand-notifications; shot notification 3
 adb shell cmd statusbar collapse
 adb logcat -d -b crash > $OUT/crash.txt
