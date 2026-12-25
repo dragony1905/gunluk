@@ -1,0 +1,201 @@
+Success
+Starting: Intent { cmp=com.dragony.gunluk/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.gunluk/.ui.MainActivity
+TotalTime: 3695
+WaitTime: 3810
+Complete
+tap gnl_main_today_picker @ 0.3,0.4 -> 110 270
+tap text=💼  Work at 65 420
+tap text=🏃  Exercise at 76 512
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'Bugun'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_pill at 225 321
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_hour at 105 312
+typed into gnl_edit_time_hour -> '08'
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_minute at 215 228
+typed into gnl_edit_time_minute -> '30'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_save at 218 497
+time pill: '08:30'
+tap text=+  New tag at 72 322
+tap resource-id=com.dragony.gunluk:id/gnl_edit_tag_input at 160 259
+typed into gnl_edit_tag_input -> 'Kahve'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_tag_add at 218 450
+OK screen has: Kahve
+tap resource-id=com.dragony.gunluk:id/gnl_edit_date_pill at 103 321
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 156
+WaitTime: 165
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'Yorucu'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 163
+WaitTime: 171
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+tap resource-id=com.dragony.gunluk:id/gnl_main_hint_close at 274 522
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 157
+WaitTime: 160
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'x'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_confirm_ok at 218 415
+tap text=Bad at 165 474
+existing note: 
+tap resource-id=com.dragony.gunluk:id/gnl_edit_delete at 282 52
+tap resource-id=com.dragony.gunluk:id/gnl_edit_confirm_cancel at 102 415
+tap resource-id=com.dragony.gunluk:id/gnl_edit_close at 38 52
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_calendar at 121 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_cal_prev at 52 134
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_stats at 186 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_today at 57 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_today_settings at 278 60
+tap text=Daily reminder at 151 518
+tap text=Reminder time at 146 616
+tap resource-id=com.dragony.gunluk:id/gnl_set_time_hour at 105 422
+typed into gnl_set_time_hour -> '20'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_set_time_save at 218 497
+OK screen has: 20:00
+Success
+Starting: Intent { cmp=com.dragony.gunluk/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.gunluk/.ui.MainActivity
+TotalTime: 1659
+WaitTime: 1666
+Complete
+tap gnl_main_today_picker @ 0.3,0.4 -> 110 234
+tap text=💼  İş at 53 420
+tap text=🏃  Spor at 63 512
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'Bugun'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_pill at 225 321
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_hour at 105 312
+typed into gnl_edit_time_hour -> '08'
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_minute at 215 228
+typed into gnl_edit_time_minute -> '30'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_time_save at 218 497
+time pill: '08:30'
+tap text=+  Yeni etiket at 79 322
+tap resource-id=com.dragony.gunluk:id/gnl_edit_tag_input at 160 259
+typed into gnl_edit_tag_input -> 'Kahve'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_tag_add at 218 450
+OK screen has: Kahve
+tap resource-id=com.dragony.gunluk:id/gnl_edit_date_pill at 103 321
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 178
+WaitTime: 185
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'Yorucu'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 157
+WaitTime: 164
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_save at 160 599
+tap resource-id=com.dragony.gunluk:id/gnl_main_hint_close at 274 486
+Starting: Intent { cmp=com.dragony.gunluk/.ui.EditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.EditActivity
+TotalTime: 165
+WaitTime: 175
+Complete
+tap resource-id=com.dragony.gunluk:id/gnl_edit_note at 160 457
+typed into gnl_edit_note -> 'x'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_edit_confirm_ok at 218 426
+tap text=Kötü at 165 474
+existing note: 
+tap resource-id=com.dragony.gunluk:id/gnl_edit_delete at 282 52
+tap resource-id=com.dragony.gunluk:id/gnl_edit_confirm_cancel at 102 415
+tap resource-id=com.dragony.gunluk:id/gnl_edit_close at 38 52
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_calendar at 121 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_cal_prev at 52 134
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_stats at 186 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_tab_today at 57 594
+tap resource-id=com.dragony.gunluk:id/gnl_main_today_settings at 278 60
+tap text=Her akşam hatırlat at 151 518
+tap text=Hatırlatma saati at 146 616
+tap resource-id=com.dragony.gunluk:id/gnl_set_time_hour at 105 422
+typed into gnl_set_time_hour -> '20'
+keyboard hidden
+tap resource-id=com.dragony.gunluk:id/gnl_set_time_save at 218 497
+OK screen has: 20:00
+tap text=Uygulama kilidi at 151 84
+tap text=1 at 72 355
+tap text=2 at 168 355
+tap text=3 at 263 355
+tap text=4 at 71 443
+tap text=1 at 72 355
+tap text=2 at 168 355
+tap text=3 at 263 355
+tap text=4 at 71 443
+Starting: Intent { cmp=com.dragony.gunluk/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.gunluk/.lock.LockActivity
+TotalTime: 2804
+WaitTime: 2807
+Complete
+OK screen has: gnl_lock_keypad
+tap text=0 at 167 619
+tap text=0 at 167 619
+tap text=0 at 167 619
+tap text=0 at 167 619
+tap text=1 at 72 355
+tap text=2 at 168 355
+tap text=3 at 263 355
+tap text=4 at 71 443
+OK screen has: gnl_main_tab_today
+Starting: Intent { cmp=com.dragony.gunluk/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.gunluk/.lock.LockActivity
+TotalTime: 2627
+WaitTime: 2635
+Complete
+tap text=1 at 72 355
+tap text=2 at 168 355
+tap text=3 at 263 355
+tap text=4 at 71 443
+Starting: Intent { cmp=com.dragony.gunluk/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.gunluk/.ui.SettingsActivity
+TotalTime: 809
+WaitTime: 816
+Complete
+NOT FOUND text=Deneme bildirimi gönder
