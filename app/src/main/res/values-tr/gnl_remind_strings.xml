@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Akşam hatırlatma bildirimi (GnlNotifier). -->
+<resources>
+    <string name="gnl_rem_title">Bugün nasıldın?</string>
+    <string name="gnl_rem_text_1">Bugün nasıl hissettiğini not etmek için bir dakikanı ayır.</string>
+    <string name="gnl_rem_text_2">Ruh hâlin için bir dokunuş, günün için bir satır. Hepsi bu.</string>
+    <string name="gnl_rem_text_3">Gün bitmeden kendine küçük bir not bırak.</string>
+    <string name="gnl_rem_text_4">İyi ya da kötü, bugün de önemli. Nasıl geçti?</string>
+</resources>

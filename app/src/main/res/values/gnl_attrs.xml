@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gun theme attributes. Set by Theme.Gnl and changed by the ThemeOverlay.Gnl.* overlays. -->
+<resources>
+    <attr name="gnl_glassFill" format="color|reference" />
+    <attr name="gnl_glassStroke" format="color|reference" />
+    <attr name="gnl_glassSheen" format="color|reference" />
+    <attr name="gnl_glassPressed" format="color|reference" />
+    <attr name="gnl_trackFill" format="color|reference" />
+    <attr name="gnl_thumbFill" format="color|reference" />
+    <attr name="gnl_textPrimary" format="color|reference" />
+    <attr name="gnl_textMuted" format="color|reference" />
+    <attr name="gnl_accent" format="color|reference" />
+    <attr name="gnl_accent2" format="color|reference" />
+    <attr name="gnl_blob1" format="color|reference" />
+    <attr name="gnl_blob2" format="color|reference" />
+    <attr name="gnl_blob3" format="color|reference" />
+    <attr name="gnl_blob4" format="color|reference" />
+    <attr name="gnl_showBlobs" format="boolean" />
+</resources>

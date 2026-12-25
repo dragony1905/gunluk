@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lock screen (LockActivity). Turkish: values-tr/gnl_lock_strings.xml -->
+<resources>
+    <string name="gnl_lock_title_unlock">Enter your PIN</string>
+    <string name="gnl_lock_title_new">Choose a 4-digit PIN</string>
+    <string name="gnl_lock_title_new_change">Choose a new PIN</string>
+    <string name="gnl_lock_title_repeat">Enter it again</string>
+    <string name="gnl_lock_title_current">Enter your current PIN</string>
+    <string name="gnl_lock_hint_unlock">Your diary is locked</string>
+    <string name="gnl_lock_hint_new">You\'ll enter it each time you open the app</string>
+    <string name="gnl_lock_hint_repeat">Just to be sure you remember it</string>
+    <string name="gnl_lock_hint_verify">To turn the app lock off</string>
+    <string name="gnl_lock_hint_change">Then you\'ll choose a new one</string>
+    <string name="gnl_lock_wrong">Wrong PIN</string>
+    <string name="gnl_lock_mismatch">The PINs didn\'t match. Choose again.</string>
+    <string name="gnl_lock_wait">Too many tries. Try again in %1$d s</string>
+    <string name="gnl_lock_backspace">Delete</string>
+    <string name="gnl_lock_biometric">Unlock with fingerprint or face</string>
+    <string name="gnl_lock_bio_title">Unlock Mood Diary</string>
+    <string name="gnl_lock_bio_subtitle">Use your fingerprint or face</string>
+    <string name="gnl_lock_bio_use_pin">Use PIN</string>
+    <string name="gnl_lock_dots_desc">%1$d of %2$d digits entered</string>
+</resources>

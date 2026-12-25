@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity). gnl_set_lang_tr / gnl_set_lang_en çevrilmez, yalnızca values/ içinde. -->
+<resources>
+    <string name="gnl_set_title">Ayarlar</string>
+
+    <string name="gnl_set_section_appearance">Görünüm</string>
+    <string name="gnl_set_theme_system">Sistem</string>
+    <string name="gnl_set_theme_light">Açık</string>
+    <string name="gnl_set_theme_dark">Koyu</string>
+    <string name="gnl_set_theme_black">Düz siyah</string>
+    <string name="gnl_set_theme_white">Düz beyaz</string>
+    <string name="gnl_set_accent">Renk</string>
+    <string name="gnl_set_accent_ocean">Okyanus</string>
+    <string name="gnl_set_accent_teal">Turkuaz</string>
+    <string name="gnl_set_accent_lavender">Lavanta</string>
+    <string name="gnl_set_accent_rose">Gül</string>
+    <string name="gnl_set_accent_sunset">Gün batımı</string>
+
+    <string name="gnl_set_section_reminders">Hatırlatma</string>
+    <string name="gnl_set_remind_daily">Her akşam hatırlat</string>
+    <string name="gnl_set_remind_daily_sub">Henüz yazmadıysan akşam nazik bir not gelir</string>
+    <string name="gnl_set_remind_time">Hatırlatma saati</string>
+    <string name="gnl_set_remind_time_sub">Yalnızca kayıt girmediğin günlerde gelir</string>
+    <string name="gnl_set_remind_on_done">Yazmadığın günlerde saat %1$s civarında bir not gelecek</string>
+    <string name="gnl_set_test">Deneme bildirimi gönder</string>
+    <string name="gnl_set_test_sub">Hatırlatmanın nasıl göründüğünü gör</string>
+    <string name="gnl_set_test_sent">Gönderildi</string>
+    <string name="gnl_set_time_title">Hatırlatma saati</string>
+    <string name="gnl_set_time_message">Bir saat seç ya da kendin yaz.</string>
+    <string name="gnl_set_time_hour">Saat</string>
+    <string name="gnl_set_time_minute">Dakika</string>
+    <string name="gnl_set_time_hour_hint">00</string>
+    <string name="gnl_set_time_minute_hint">00</string>
+    <string name="gnl_set_time_invalid">00:00 ile 23:59 arasında geçerli bir saat gir</string>
+    <string name="gnl_set_save">Kaydet</string>
+    <string name="gnl_set_notif_off_title">Bildirimler kapalı</string>
+    <string name="gnl_set_notif_off_message">Hatırlatmayı alabilmek için telefonun ayarlarından Günlük\'e bildirim izni ver.</string>
+    <string name="gnl_set_open_settings">Ayarları aç</string>
+
+    <string name="gnl_set_section_privacy">Gizlilik</string>
+    <string name="gnl_set_lock">Uygulama kilidi</string>
+    <string name="gnl_set_lock_sub">Uygulama açılırken 4 haneli PIN sor</string>
+    <string name="gnl_set_change_pin">PIN\'i değiştir</string>
+    <string name="gnl_set_biometric">Parmak izi veya yüzle aç</string>
+    <string name="gnl_set_biometric_sub">PIN\'in her zaman çalışmaya devam eder</string>
+    <string name="gnl_set_privacy_footer">Kilit açıkken uygulama son uygulamalarda gizlenir ve ekran görüntüsü alınamaz.</string>
+    <string name="gnl_set_lock_on_done">Uygulama kilidi açıldı</string>
+    <string name="gnl_set_lock_off_done">Uygulama kilidi kapatıldı</string>
+    <string name="gnl_set_pin_changed">PIN değiştirildi</string>
+
+    <string name="gnl_set_section_notifications">Bildirimler</string>
+    <string name="gnl_set_notifications">Bildirim ayarları</string>
+    <string name="gnl_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="gnl_set_section_language">Dil</string>
+    <string name="gnl_set_lang_system">Sistem</string>
+
+    <string name="gnl_set_section_data">Veriler</string>
+    <string name="gnl_set_backup">Yedekle</string>
+    <string name="gnl_set_backup_sub">Tüm kayıtlarını bir dosyaya kaydet</string>
+    <string name="gnl_set_backup_done">Yedek kaydedildi</string>
+    <string name="gnl_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="gnl_set_restore">Yedekten geri yükle</string>
+    <string name="gnl_set_restore_sub">Yedek dosyasındaki kayıtları ekle</string>
+    <string name="gnl_set_restore_done">%1$d kayıt eklendi</string>
+    <string name="gnl_set_restore_invalid">Bu geçerli bir yedek dosyası değil</string>
+    <string name="gnl_set_restore_failed">Dosya okunamadı</string>
+    <string name="gnl_set_csv">CSV olarak dışa aktar</string>
+    <string name="gnl_set_csv_sub">Kayıtlarını bir tablo uygulamasında aç</string>
+    <string name="gnl_set_csv_done">CSV kaydedildi</string>
+    <string name="gnl_set_csv_failed">CSV kaydedilemedi</string>
+    <string name="gnl_set_reset">Tüm kayıtları sil</string>
+    <string name="gnl_set_reset_title">Tüm kayıtlar silinsin mi?</string>
+    <string name="gnl_set_reset_message">Tüm ruh hâlleri ve notlar bu telefondan silinecek. Bu işlem geri alınamaz.</string>
+    <string name="gnl_set_cancel">Vazgeç</string>
+    <string name="gnl_set_delete">Sil</string>
+    <string name="gnl_set_reset_done">Tüm kayıtlar silindi</string>
+    <string name="gnl_set_data_local">Tüm kayıtlar yalnızca bu telefonda kalır. İnternet izni yok.</string>
+
+    <string name="gnl_set_section_about">Hakkında</string>
+    <string name="gnl_set_version">Sürüm</string>
+    <string name="gnl_set_source">GitHub\'da kaynak kod</string>
+    <string name="gnl_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="gnl_set_open_failed">Bu ekran açılamadı</string>
+</resources>

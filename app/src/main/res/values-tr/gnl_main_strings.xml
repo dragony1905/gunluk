@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sekme çubuğu -->
+    <string name="gnl_main_tab_today">Bugün</string>
+    <string name="gnl_main_tab_calendar">Takvim</string>
+    <string name="gnl_main_tab_stats">İstatistik</string>
+    <string name="gnl_main_add">Yeni kayıt</string>
+
+    <!-- Bugün -->
+    <string name="gnl_main_ask">Şu an nasıl hissediyorsun?</string>
+    <string name="gnl_main_ask_sub">Not almak için bir yüze dokun.</string>
+    <string name="gnl_main_streak_label">günlük seri</string>
+    <plurals name="gnl_main_week_label">
+        <item quantity="one">bu haftaki kayıt</item>
+        <item quantity="other">bu haftaki kayıt</item>
+    </plurals>
+    <string name="gnl_main_week_avg_label">haftanın ortalaması</string>
+    <string name="gnl_main_dash">—</string>
+    <string name="gnl_main_hint_title">Her akşam nazik bir hatırlatma ister misin?</string>
+    <string name="gnl_main_hint_text">Bildirim saat %1$s olunca gelir. Saati istediğin zaman Ayarlar\'dan değiştirebilirsin.</string>
+    <string name="gnl_main_hint_on">Aç</string>
+    <string name="gnl_main_hint_done">Hatırlatma açık · her akşam saat %1$s</string>
+    <string name="gnl_main_hint_denied">Bildirimler kapalı. Ayarlar\'dan açabilirsin.</string>
+    <string name="gnl_main_recent">Son günler</string>
+    <string name="gnl_main_no_recent">Son iki haftada kayıt yok. Eski kayıtların Takvim\'de.</string>
+    <string name="gnl_main_empty_title">Günlüğün henüz boş</string>
+    <string name="gnl_main_empty_text">İlk kaydını yazmak için yukarıdan nasıl hissettiğini seç.</string>
+    <string name="gnl_main_day_avg">Günün ortalaması: %1$s</string>
+    <string name="gnl_main_entry_desc">%1$s, %2$s</string>
+
+    <!-- Takvim -->
+    <string name="gnl_main_cal_title">Takvim</string>
+    <string name="gnl_main_cal_prev">Önceki ay</string>
+    <string name="gnl_main_cal_next">Sonraki ay</string>
+    <plurals name="gnl_main_cal_summary">
+        <item quantity="one">%1$d gün yazıldı · ortalama %2$s</item>
+        <item quantity="other">%1$d gün yazıldı · ortalama %2$s</item>
+    </plurals>
+    <string name="gnl_main_cal_month_empty">Bu ay henüz bir şey yazılmadı</string>
+    <string name="gnl_main_cal_day_empty">Bu güne bir şey yazılmamış</string>
+    <string name="gnl_main_cal_add">Bu güne kayıt ekle</string>
+
+    <!-- İstatistik -->
+    <string name="gnl_main_stats_title">İstatistik</string>
+    <string name="gnl_main_range_7">7 gün</string>
+    <string name="gnl_main_range_30">30 gün</string>
+    <string name="gnl_main_range_90">90 gün</string>
+    <string name="gnl_main_range_year">Yıl</string>
+    <string name="gnl_main_stat_avg">Ortalama · %1$s</string>
+    <string name="gnl_main_stat_entries">Kayıt</string>
+    <string name="gnl_main_stat_days">Yazılan gün</string>
+    <string name="gnl_main_stat_streak">En uzun seri</string>
+    <plurals name="gnl_main_days_n">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="gnl_main_times_n">
+        <item quantity="one">%d kez</item>
+        <item quantity="other">%d kez</item>
+    </plurals>
+    <string name="gnl_main_chart_title">Zaman içinde ruh hâlin</string>
+    <string name="gnl_main_bars_title">Ruh hâli dağılımı</string>
+    <string name="gnl_main_tags_title">Aktiviteler</string>
+    <string name="gnl_main_tags_hint">ve onlarla nasıl hissettiğin</string>
+    <string name="gnl_main_tags_none">Bu dönemde aktivite etiketi yok.</string>
+    <string name="gnl_main_tag_desc">%1$s, %2$s, ortalama %3$s</string>
+    <string name="gnl_main_weekdays_title">Haftanın günleri</string>
+    <string name="gnl_main_best_day">En iyi %1$s günleri hissediyorsun</string>
+    <string name="gnl_main_stats_empty_title">Bu dönemde henüz kayıt yok</string>
+    <string name="gnl_main_stats_empty_text">Yazdığın kayıtlar burada grafik olarak görünecek.</string>
+</resources>

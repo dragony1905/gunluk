@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Accessibility words for the custom views (Agent A). Turkish: values-tr/gnl_view_strings.xml -->
+<resources>
+    <!-- Calendar day: "Monday, 3 March, Good" -->
+    <string name="gnl_view_day_mood">%1$s, %2$s</string>
+    <string name="gnl_view_day_empty">%1$s, no entry</string>
+    <string name="gnl_view_day_today">Today, %1$s</string>
+    <!-- Mood chart -->
+    <string name="gnl_view_chart_desc">Mood chart: %1$d days with entries, average %2$s (%3$s)</string>
+    <string name="gnl_view_chart_empty">Mood chart: no entries yet</string>
+    <!-- Mood distribution -->
+    <string name="gnl_view_percent">%1$d%%</string>
+    <string name="gnl_view_bars_row">%1$s: %2$d (%3$d%%)</string>
+    <string name="gnl_view_bars_desc">Mood distribution. %1$s</string>
+    <!-- Weekday averages -->
+    <string name="gnl_view_weekday_row">%1$s: %2$s</string>
+    <string name="gnl_view_weekday_none">no entry</string>
+    <string name="gnl_view_weekday_desc">Average mood by weekday. %1$s</string>
+</resources>

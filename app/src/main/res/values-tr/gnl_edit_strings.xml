@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gnl_edit_title_new">Yeni kayıt</string>
+    <string name="gnl_edit_title_edit">Kaydı düzenle</string>
+    <string name="gnl_edit_question">Nasılsın?</string>
+    <string name="gnl_edit_pick_hint">Sana uyan yüze dokun</string>
+    <string name="gnl_edit_pick_mood">Önce nasıl hissettiğini seç</string>
+    <string name="gnl_edit_date_desc">Tarih: %1$s. Değiştir</string>
+    <string name="gnl_edit_time_desc">Saat: %1$s. Değiştir</string>
+
+    <string name="gnl_edit_section_tags">Neler yaptın?</string>
+    <string name="gnl_edit_new_tag">Yeni etiket</string>
+    <string name="gnl_edit_tag_title">Yeni etiket</string>
+    <string name="gnl_edit_tag_message">Kısa bir ad ver, örneğin Yoga ya da Kahve.</string>
+    <string name="gnl_edit_tag_hint">Etiket adı</string>
+    <string name="gnl_edit_tag_add">Ekle</string>
+    <string name="gnl_edit_tag_empty">Önce bir ad yaz</string>
+    <string name="gnl_edit_tag_remove_title">“%1$s” kaldırılsın mı?</string>
+    <string name="gnl_edit_tag_remove_message">Etiket listenden çıkar. Daha önce kaydettiğin kayıtlarda kalır.</string>
+    <string name="gnl_edit_tag_remove">Kaldır</string>
+    <string name="gnl_edit_tag_long_press">Kendi eklediğin bir etiketi kaldırmak için ona basılı tut</string>
+
+    <string name="gnl_edit_section_note">Not</string>
+    <string name="gnl_edit_note_hint">Günün hakkında birkaç şey yaz…</string>
+    <string name="gnl_edit_counter">%1$d/%2$d</string>
+
+    <string name="gnl_edit_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="gnl_edit_delete_message">Bu kaydın ruh hâli, etiketleri ve notu silinecek.</string>
+    <string name="gnl_edit_discard_title">Kaydetmeden çıkılsın mı?</string>
+    <string name="gnl_edit_discard_message">Burada yaptığın değişiklikler kaydedilmeyecek.</string>
+    <string name="gnl_edit_discard">Çık</string>
+
+    <string name="gnl_edit_date_title">Bir gün seç</string>
+    <string name="gnl_edit_prev_month">Önceki ay</string>
+    <string name="gnl_edit_next_month">Sonraki ay</string>
+
+    <string name="gnl_edit_time_title">Saat</string>
+    <string name="gnl_edit_time_message">Bir saat yaz ya da aşağıdan seç.</string>
+    <string name="gnl_edit_time_now">Şimdi</string>
+    <string name="gnl_edit_time_hour">Saat</string>
+    <string name="gnl_edit_time_minute">Dakika</string>
+    <string name="gnl_edit_time_hour_hint">SS</string>
+    <string name="gnl_edit_time_minute_hint">DD</string>
+    <string name="gnl_edit_time_invalid">00:00 ile 23:59 arasında bir saat gir</string>
+</resources>

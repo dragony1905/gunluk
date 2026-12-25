@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Gun (Focus) theme. Light/dark comes from values / values-night colors. At runtime
+         GnlTheme.apply() adds one accent overlay (ThemeOverlay.Gnl.Ocean ...) and, for the plain
+         modes, ThemeOverlay.Gnl.Black / .White. -->
+    <style name="Theme.Gnl" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gnl_acc_ocean</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_ocean_2</item>
+        <item name="colorOnSecondary">@color/gnl_white</item>
+        <item name="android:colorBackground">@color/gnl_surface</item>
+        <item name="colorSurface">@color/gnl_surface</item>
+        <item name="colorOnSurface">@color/gnl_on_surface</item>
+        <item name="colorOnBackground">@color/gnl_on_surface</item>
+        <item name="android:textColorPrimary">@color/gnl_text_primary</item>
+        <item name="android:textColorSecondary">@color/gnl_text_muted</item>
+        <item name="android:textColorHint">@color/gnl_text_muted</item>
+
+        <item name="gnl_glassFill">@color/gnl_glass_fill</item>
+        <item name="gnl_glassStroke">@color/gnl_glass_stroke</item>
+        <item name="gnl_glassSheen">@color/gnl_glass_sheen</item>
+        <item name="gnl_glassPressed">@color/gnl_glass_pressed</item>
+        <item name="gnl_trackFill">@color/gnl_track_fill</item>
+        <item name="gnl_thumbFill">@color/gnl_thumb_fill</item>
+        <item name="gnl_textPrimary">@color/gnl_text_primary</item>
+        <item name="gnl_textMuted">@color/gnl_text_muted</item>
+        <item name="gnl_accent">@color/gnl_acc_ocean</item>
+        <item name="gnl_accent2">@color/gnl_acc_ocean_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_ocean_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_ocean_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_ocean_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_ocean_blob_4</item>
+        <item name="gnl_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/gnl_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/gnl_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/gnl_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Gnl.Ocean" parent="">
+        <item name="colorPrimary">@color/gnl_acc_ocean</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_ocean_2</item>
+        <item name="gnl_accent">@color/gnl_acc_ocean</item>
+        <item name="gnl_accent2">@color/gnl_acc_ocean_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_ocean_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_ocean_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_ocean_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gnl.Teal" parent="">
+        <item name="colorPrimary">@color/gnl_acc_teal</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_teal_2</item>
+        <item name="gnl_accent">@color/gnl_acc_teal</item>
+        <item name="gnl_accent2">@color/gnl_acc_teal_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_teal_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_teal_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_teal_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gnl.Lavender" parent="">
+        <item name="colorPrimary">@color/gnl_acc_lavender</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_lavender_2</item>
+        <item name="gnl_accent">@color/gnl_acc_lavender</item>
+        <item name="gnl_accent2">@color/gnl_acc_lavender_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_lavender_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_lavender_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_lavender_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gnl.Rose" parent="">
+        <item name="colorPrimary">@color/gnl_acc_rose</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_rose_2</item>
+        <item name="gnl_accent">@color/gnl_acc_rose</item>
+        <item name="gnl_accent2">@color/gnl_acc_rose_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_rose_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_rose_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_rose_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Gnl.Sunset" parent="">
+        <item name="colorPrimary">@color/gnl_acc_sunset</item>
+        <item name="colorOnPrimary">@color/gnl_white</item>
+        <item name="colorSecondary">@color/gnl_acc_sunset_2</item>
+        <item name="gnl_accent">@color/gnl_acc_sunset</item>
+        <item name="gnl_accent2">@color/gnl_acc_sunset_2</item>
+        <item name="gnl_blob1">@color/gnl_acc_sunset_blob_1</item>
+        <item name="gnl_blob2">@color/gnl_acc_sunset_blob_2</item>
+        <item name="gnl_blob3">@color/gnl_acc_sunset_blob_3</item>
+        <item name="gnl_blob4">@color/gnl_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Gnl.Black" parent="">
+        <item name="android:windowBackground">@color/gnl_plain_black_window</item>
+        <item name="android:colorBackground">@color/gnl_plain_black_window</item>
+        <item name="colorSurface">@color/gnl_plain_black_window</item>
+        <item name="colorOnSurface">@color/gnl_plain_black_text</item>
+        <item name="colorOnBackground">@color/gnl_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/gnl_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/gnl_plain_black_muted</item>
+        <item name="android:textColorHint">@color/gnl_plain_black_muted</item>
+        <item name="gnl_glassFill">@color/gnl_plain_black_card</item>
+        <item name="gnl_glassStroke">@color/gnl_plain_black_stroke</item>
+        <item name="gnl_glassSheen">@color/gnl_transparent</item>
+        <item name="gnl_glassPressed">@color/gnl_plain_black_pressed</item>
+        <item name="gnl_trackFill">@color/gnl_plain_black_track</item>
+        <item name="gnl_thumbFill">@color/gnl_plain_black_thumb</item>
+        <item name="gnl_textPrimary">@color/gnl_plain_black_text</item>
+        <item name="gnl_textMuted">@color/gnl_plain_black_muted</item>
+        <item name="gnl_blob1">@color/gnl_transparent</item>
+        <item name="gnl_blob2">@color/gnl_transparent</item>
+        <item name="gnl_blob3">@color/gnl_transparent</item>
+        <item name="gnl_blob4">@color/gnl_transparent</item>
+        <item name="gnl_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Gnl.White" parent="">
+        <item name="android:windowBackground">@color/gnl_plain_white_window</item>
+        <item name="android:colorBackground">@color/gnl_plain_white_window</item>
+        <item name="colorSurface">@color/gnl_plain_white_window</item>
+        <item name="colorOnSurface">@color/gnl_plain_white_text</item>
+        <item name="colorOnBackground">@color/gnl_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/gnl_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/gnl_plain_white_muted</item>
+        <item name="android:textColorHint">@color/gnl_plain_white_muted</item>
+        <item name="gnl_glassFill">@color/gnl_plain_white_card</item>
+        <item name="gnl_glassStroke">@color/gnl_plain_white_stroke</item>
+        <item name="gnl_glassSheen">@color/gnl_transparent</item>
+        <item name="gnl_glassPressed">@color/gnl_plain_white_pressed</item>
+        <item name="gnl_trackFill">@color/gnl_plain_white_track</item>
+        <item name="gnl_thumbFill">@color/gnl_plain_white_thumb</item>
+        <item name="gnl_textPrimary">@color/gnl_plain_white_text</item>
+        <item name="gnl_textMuted">@color/gnl_plain_white_muted</item>
+        <item name="gnl_blob1">@color/gnl_transparent</item>
+        <item name="gnl_blob2">@color/gnl_transparent</item>
+        <item name="gnl_blob3">@color/gnl_transparent</item>
+        <item name="gnl_blob4">@color/gnl_transparent</item>
+        <item name="gnl_showBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text styles (Inter) ===================== -->
+    <style name="Gnl.Text" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/gnl_textPrimary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Gnl.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Gnl.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/gnl_textMuted</item>
+    </style>
+    <style name="Gnl.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Gnl.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Gnl.Text.Muted">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/gnl_textMuted</item>
+    </style>
+    <style name="Gnl.Text.Counter">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- Glass card container; the background is set from code (GnlGlass.card) -->
+    <style name="Gnl.Card" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+</resources>

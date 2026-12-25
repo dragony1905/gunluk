@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lock screen: blobs behind, lock icon in a glass tile, title + hint, 4 PIN dots and a round
+     glass keypad (keys are inflated from gnl_lock_key.xml by LockActivity). No EditText. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/gnl_lock_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.gunluk.ui.GnlBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/gnl_lock_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/gnl_lock_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="56dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="24dp">
+
+            <FrameLayout
+                android:id="@+id/gnl_lock_icon_tile"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:importantForAccessibility="no">
+
+                <ImageView
+                    android:id="@+id/gnl_lock_icon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/gnl_ic_lock"
+                    app:tint="?attr/gnl_accent" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/gnl_lock_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:accessibilityHeading="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center_horizontal"
+                android:includeFontPadding="false"
+                android:textColor="?attr/gnl_textPrimary"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/gnl_lock_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:accessibilityLiveRegion="polite"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="center_horizontal"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="2dp"
+                android:minLines="2"
+                android:textColor="?attr/gnl_textMuted"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/gnl_lock_dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:focusable="true"
+                android:gravity="center"
+                android:minHeight="24dp"
+                android:orientation="horizontal" />
+
+            <LinearLayout
+                android:id="@+id/gnl_lock_keypad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Only when setting / checking / changing the PIN from Settings -->
+    <ImageView
+        android:id="@+id/gnl_lock_close"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:clickable="true"
+        android:contentDescription="@string/gnl_close"
+        android:focusable="true"
+        android:padding="11dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/gnl_ic_close"
+        android:visibility="gone"
+        app:tint="?attr/gnl_textPrimary" />
+</FrameLayout>

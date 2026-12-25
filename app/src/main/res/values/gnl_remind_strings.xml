@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The evening reminder notification (GnlNotifier). Turkish: values-tr/gnl_remind_strings.xml -->
+<resources>
+    <string name="gnl_rem_title">How was your day?</string>
+    <string name="gnl_rem_text_1">Take a moment to note how you feel today.</string>
+    <string name="gnl_rem_text_2">One tap for your mood, a line for your day. That\'s all.</string>
+    <string name="gnl_rem_text_3">Before the day ends, leave a little note for yourself.</string>
+    <string name="gnl_rem_text_4">Good or bad, today counts too. How did it go?</string>
+</resources>

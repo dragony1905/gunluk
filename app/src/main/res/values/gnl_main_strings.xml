@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen (Today / Calendar / Insights). Turkish: values-tr/gnl_main_strings.xml -->
+<resources>
+    <!-- Tab bar -->
+    <string name="gnl_main_tab_today">Today</string>
+    <string name="gnl_main_tab_calendar">Calendar</string>
+    <string name="gnl_main_tab_stats">Insights</string>
+    <string name="gnl_main_add">New entry</string>
+
+    <!-- Today -->
+    <string name="gnl_main_ask">How are you right now?</string>
+    <string name="gnl_main_ask_sub">Tap a face to write it down.</string>
+    <string name="gnl_main_streak_label">day streak</string>
+    <plurals name="gnl_main_week_label">
+        <item quantity="one">entry this week</item>
+        <item quantity="other">entries this week</item>
+    </plurals>
+    <string name="gnl_main_week_avg_label">this week\'s mood</string>
+    <string name="gnl_main_dash">—</string>
+    <string name="gnl_main_hint_title">Want a gentle reminder every evening?</string>
+    <string name="gnl_main_hint_text">It arrives at %1$s. You can change the time in Settings anytime.</string>
+    <string name="gnl_main_hint_on">Turn on</string>
+    <string name="gnl_main_hint_done">Reminder is on · every evening at %1$s</string>
+    <string name="gnl_main_hint_denied">Notifications are off. You can turn them on in Settings.</string>
+    <string name="gnl_main_recent">Recent</string>
+    <string name="gnl_main_no_recent">Nothing in the last two weeks. Your older entries are in the Calendar.</string>
+    <string name="gnl_main_empty_title">Your diary is empty</string>
+    <string name="gnl_main_empty_text">Pick how you feel above to write your first entry.</string>
+    <string name="gnl_main_day_avg">Day average: %1$s</string>
+    <string name="gnl_main_entry_desc">%1$s, %2$s</string>
+
+    <!-- Calendar -->
+    <string name="gnl_main_cal_title">Calendar</string>
+    <string name="gnl_main_cal_prev">Previous month</string>
+    <string name="gnl_main_cal_next">Next month</string>
+    <plurals name="gnl_main_cal_summary">
+        <item quantity="one">%1$d day written · average %2$s</item>
+        <item quantity="other">%1$d days written · average %2$s</item>
+    </plurals>
+    <string name="gnl_main_cal_month_empty">Nothing written this month yet</string>
+    <string name="gnl_main_cal_day_empty">Nothing written on this day</string>
+    <string name="gnl_main_cal_add">Add an entry for this day</string>
+
+    <!-- Insights -->
+    <string name="gnl_main_stats_title">Insights</string>
+    <string name="gnl_main_range_7">7 days</string>
+    <string name="gnl_main_range_30">30 days</string>
+    <string name="gnl_main_range_90">90 days</string>
+    <string name="gnl_main_range_year">Year</string>
+    <string name="gnl_main_stat_avg">Average · %1$s</string>
+    <string name="gnl_main_stat_entries">Entries</string>
+    <string name="gnl_main_stat_days">Days written</string>
+    <string name="gnl_main_stat_streak">Best streak</string>
+    <plurals name="gnl_main_days_n">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="gnl_main_times_n">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d times</item>
+    </plurals>
+    <string name="gnl_main_chart_title">Mood over time</string>
+    <string name="gnl_main_bars_title">Mood count</string>
+    <string name="gnl_main_tags_title">Activities</string>
+    <string name="gnl_main_tags_hint">and how you felt with them</string>
+    <string name="gnl_main_tags_none">No activities tagged in this period.</string>
+    <string name="gnl_main_tag_desc">%1$s, %2$s, average %3$s</string>
+    <string name="gnl_main_weekdays_title">Weekdays</string>
+    <string name="gnl_main_best_day">You feel best on %1$s</string>
+    <string name="gnl_main_stats_empty_title">No entries in this period yet</string>
+    <string name="gnl_main_stats_empty_text">The entries you write will show up here as charts.</string>
+</resources>

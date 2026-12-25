@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (SettingsActivity). Turkish: values-tr/gnl_settings_strings.xml -->
+<resources>
+    <string name="gnl_set_title">Settings</string>
+
+    <string name="gnl_set_section_appearance">Appearance</string>
+    <string name="gnl_set_theme_system">System</string>
+    <string name="gnl_set_theme_light">Light</string>
+    <string name="gnl_set_theme_dark">Dark</string>
+    <string name="gnl_set_theme_black">Pure black</string>
+    <string name="gnl_set_theme_white">Pure white</string>
+    <string name="gnl_set_accent">Accent color</string>
+    <string name="gnl_set_accent_ocean">Ocean</string>
+    <string name="gnl_set_accent_teal">Teal</string>
+    <string name="gnl_set_accent_lavender">Lavender</string>
+    <string name="gnl_set_accent_rose">Rose</string>
+    <string name="gnl_set_accent_sunset">Sunset</string>
+
+    <string name="gnl_set_section_reminders">Reminder</string>
+    <string name="gnl_set_remind_daily">Daily reminder</string>
+    <string name="gnl_set_remind_daily_sub">A gentle note in the evening if you haven\'t written yet</string>
+    <string name="gnl_set_remind_time">Reminder time</string>
+    <string name="gnl_set_remind_time_sub">Only comes on days without an entry</string>
+    <string name="gnl_set_remind_on_done">A note will come around %1$s on days you haven\'t written</string>
+    <string name="gnl_set_test">Send a test notification</string>
+    <string name="gnl_set_test_sub">See how the reminder looks</string>
+    <string name="gnl_set_test_sent">Sent</string>
+    <string name="gnl_set_time_title">Reminder time</string>
+    <string name="gnl_set_time_message">Pick a time or type your own.</string>
+    <string name="gnl_set_time_hour">Hour</string>
+    <string name="gnl_set_time_minute">Minute</string>
+    <string name="gnl_set_time_hour_hint">00</string>
+    <string name="gnl_set_time_minute_hint">00</string>
+    <string name="gnl_set_time_invalid">Enter a valid time between 00:00 and 23:59</string>
+    <string name="gnl_set_save">Save</string>
+    <string name="gnl_set_notif_off_title">Notifications are off</string>
+    <string name="gnl_set_notif_off_message">To get the reminder, allow notifications for Mood Diary in the phone\'s settings.</string>
+    <string name="gnl_set_open_settings">Open settings</string>
+
+    <string name="gnl_set_section_privacy">Privacy</string>
+    <string name="gnl_set_lock">App lock</string>
+    <string name="gnl_set_lock_sub">Ask for a 4-digit PIN when the app opens</string>
+    <string name="gnl_set_change_pin">Change PIN</string>
+    <string name="gnl_set_biometric">Unlock with fingerprint or face</string>
+    <string name="gnl_set_biometric_sub">Your PIN always works too</string>
+    <string name="gnl_set_privacy_footer">With the lock on, the app is hidden in recent apps and screenshots.</string>
+    <string name="gnl_set_lock_on_done">App lock is on</string>
+    <string name="gnl_set_lock_off_done">App lock is off</string>
+    <string name="gnl_set_pin_changed">PIN changed</string>
+
+    <string name="gnl_set_section_notifications">Notifications</string>
+    <string name="gnl_set_notifications">Notification settings</string>
+    <string name="gnl_set_notifications_sub">Sound, vibration and lock screen</string>
+
+    <string name="gnl_set_section_language">Language</string>
+    <string name="gnl_set_lang_system">System</string>
+    <string name="gnl_set_lang_tr" translatable="false">Türkçe</string>
+    <string name="gnl_set_lang_en" translatable="false">English</string>
+
+    <string name="gnl_set_section_data">Data</string>
+    <string name="gnl_set_backup">Back up</string>
+    <string name="gnl_set_backup_sub">Save all entries to a file</string>
+    <string name="gnl_set_backup_done">Backup saved</string>
+    <string name="gnl_set_backup_failed">Couldn\'t save the backup</string>
+    <string name="gnl_set_restore">Restore from backup</string>
+    <string name="gnl_set_restore_sub">Add the entries from a backup file</string>
+    <string name="gnl_set_restore_done">%1$d entries added</string>
+    <string name="gnl_set_restore_invalid">Not a valid backup file</string>
+    <string name="gnl_set_restore_failed">Couldn\'t read the file</string>
+    <string name="gnl_set_csv">Export as CSV</string>
+    <string name="gnl_set_csv_sub">Open your entries in a spreadsheet app</string>
+    <string name="gnl_set_csv_done">CSV saved</string>
+    <string name="gnl_set_csv_failed">Couldn\'t save the CSV</string>
+    <string name="gnl_set_reset">Delete all entries</string>
+    <string name="gnl_set_reset_title">Delete all entries?</string>
+    <string name="gnl_set_reset_message">Every mood and note will be deleted from this phone. This can\'t be undone.</string>
+    <string name="gnl_set_cancel">Cancel</string>
+    <string name="gnl_set_delete">Delete</string>
+    <string name="gnl_set_reset_done">All entries deleted</string>
+    <string name="gnl_set_data_local">All entries stay on this phone. No internet permission.</string>
+
+    <string name="gnl_set_section_about">About</string>
+    <string name="gnl_set_version">Version</string>
+    <string name="gnl_set_source">Source code on GitHub</string>
+    <string name="gnl_set_source_sub">Free and open source</string>
+    <string name="gnl_set_open_failed">Couldn\'t open this screen</string>
+</resources>

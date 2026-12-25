@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kilit ekranı (LockActivity). -->
+<resources>
+    <string name="gnl_lock_title_unlock">PIN\'ini gir</string>
+    <string name="gnl_lock_title_new">4 haneli bir PIN seç</string>
+    <string name="gnl_lock_title_new_change">Yeni PIN\'ini seç</string>
+    <string name="gnl_lock_title_repeat">Bir kez daha gir</string>
+    <string name="gnl_lock_title_current">Mevcut PIN\'ini gir</string>
+    <string name="gnl_lock_hint_unlock">Günlüğün kilitli</string>
+    <string name="gnl_lock_hint_new">Uygulamayı her açtığında bunu gireceksin</string>
+    <string name="gnl_lock_hint_repeat">Doğru hatırladığından emin olalım</string>
+    <string name="gnl_lock_hint_verify">Uygulama kilidini kapatmak için</string>
+    <string name="gnl_lock_hint_change">Ardından yenisini seçeceksin</string>
+    <string name="gnl_lock_wrong">Yanlış PIN</string>
+    <string name="gnl_lock_mismatch">PIN\'ler eşleşmedi. Yeniden seç.</string>
+    <string name="gnl_lock_wait">Çok fazla deneme. %1$d sn sonra tekrar dene</string>
+    <string name="gnl_lock_backspace">Sil</string>
+    <string name="gnl_lock_biometric">Parmak izi veya yüzle aç</string>
+    <string name="gnl_lock_bio_title">Günlük\'ü aç</string>
+    <string name="gnl_lock_bio_subtitle">Parmak izini ya da yüzünü kullan</string>
+    <string name="gnl_lock_bio_use_pin">PIN kullan</string>
+    <string name="gnl_lock_dots_desc">%2$d haneden %1$d tanesi girildi</string>
+</resources>

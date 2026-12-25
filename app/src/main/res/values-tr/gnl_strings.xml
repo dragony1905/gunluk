@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gnl_title">Günlük</string>
+    <string name="gnl_back">Geri</string>
+    <string name="gnl_close">Kapat</string>
+    <string name="gnl_selected">%1$s, seçili</string>
+    <string name="gnl_settings">Ayarlar</string>
+    <string name="gnl_on">Açık</string>
+    <string name="gnl_off">Kapalı</string>
+    <string name="gnl_ok">Tamam</string>
+    <string name="gnl_cancel">Vazgeç</string>
+    <string name="gnl_save">Kaydet</string>
+    <string name="gnl_saved">Kaydedildi</string>
+    <string name="gnl_delete">Sil</string>
+    <string name="gnl_deleted">Kayıt silindi</string>
+    <string name="gnl_undo">Geri al</string>
+    <string name="gnl_edit">Düzenle</string>
+    <string name="gnl_today">Bugün</string>
+    <string name="gnl_yesterday">Dün</string>
+
+    <string name="gnl_greet_morning">Günaydın</string>
+    <string name="gnl_greet_day">İyi günler</string>
+    <string name="gnl_greet_evening">İyi akşamlar</string>
+    <string name="gnl_greet_night">İyi geceler</string>
+
+    <string name="gnl_mood_1">Berbat</string>
+    <string name="gnl_mood_2">Kötü</string>
+    <string name="gnl_mood_3">İdare eder</string>
+    <string name="gnl_mood_4">İyi</string>
+    <string name="gnl_mood_5">Harika</string>
+
+    <string name="gnl_tag_work">İş</string>
+    <string name="gnl_tag_family">Aile</string>
+    <string name="gnl_tag_friends">Arkadaşlar</string>
+    <string name="gnl_tag_love">Aşk</string>
+    <string name="gnl_tag_sport">Spor</string>
+    <string name="gnl_tag_sleep">İyi uyku</string>
+    <string name="gnl_tag_food">Güzel yemek</string>
+    <string name="gnl_tag_study">Ders</string>
+    <string name="gnl_tag_hobby">Hobi</string>
+    <string name="gnl_tag_music">Müzik</string>
+    <string name="gnl_tag_games">Oyun</string>
+    <string name="gnl_tag_nature">Doğa</string>
+    <string name="gnl_tag_travel">Gezi</string>
+    <string name="gnl_tag_shopping">Alışveriş</string>
+    <string name="gnl_tag_health">Sağlık</string>
+    <string name="gnl_tag_rest">Dinlenme</string>
+    <string name="gnl_tag_stress">Stres</string>
+    <string name="gnl_tag_weather">Hava</string>
+
+    <string name="gnl_channel">Günlük hatırlatma</string>
+    <string name="gnl_channel_desc">Gününün nasıl geçtiğini yazman için akşam gelen nazik bir hatırlatma</string>
+</resources>

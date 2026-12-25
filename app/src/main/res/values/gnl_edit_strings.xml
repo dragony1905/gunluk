@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Entry editor (EditActivity) and the glass dialogs of GnlDialogs. Turkish: values-tr/gnl_edit_strings.xml -->
+<resources>
+    <string name="gnl_edit_title_new">New entry</string>
+    <string name="gnl_edit_title_edit">Edit entry</string>
+    <string name="gnl_edit_question">How are you?</string>
+    <string name="gnl_edit_pick_hint">Tap the face that fits</string>
+    <string name="gnl_edit_pick_mood">Pick how you feel first</string>
+    <string name="gnl_edit_date_desc">Date: %1$s. Change</string>
+    <string name="gnl_edit_time_desc">Time: %1$s. Change</string>
+
+    <!-- Tags -->
+    <string name="gnl_edit_section_tags">What did you do?</string>
+    <string name="gnl_edit_new_tag">New tag</string>
+    <string name="gnl_edit_tag_title">New tag</string>
+    <string name="gnl_edit_tag_message">Give it a short name, like Yoga or Coffee.</string>
+    <string name="gnl_edit_tag_hint">Tag name</string>
+    <string name="gnl_edit_tag_add">Add</string>
+    <string name="gnl_edit_tag_empty">Type a name first</string>
+    <string name="gnl_edit_tag_remove_title">Remove “%1$s”?</string>
+    <string name="gnl_edit_tag_remove_message">It leaves your tag list. Entries you already saved keep it.</string>
+    <string name="gnl_edit_tag_remove">Remove</string>
+    <string name="gnl_edit_tag_long_press">Long-press a tag you made to remove it</string>
+
+    <!-- Note -->
+    <string name="gnl_edit_section_note">Note</string>
+    <string name="gnl_edit_note_hint">Write a few words about your day…</string>
+    <string name="gnl_edit_counter">%1$d/%2$d</string>
+
+    <!-- Delete / discard -->
+    <string name="gnl_edit_delete_title">Delete this entry?</string>
+    <string name="gnl_edit_delete_message">The mood, tags and note of this entry will be removed.</string>
+    <string name="gnl_edit_discard_title">Discard changes?</string>
+    <string name="gnl_edit_discard_message">What you changed here won’t be saved.</string>
+    <string name="gnl_edit_discard">Discard</string>
+
+    <!-- Date dialog -->
+    <string name="gnl_edit_date_title">Pick a day</string>
+    <string name="gnl_edit_prev_month">Previous month</string>
+    <string name="gnl_edit_next_month">Next month</string>
+
+    <!-- Time dialog -->
+    <string name="gnl_edit_time_title">Time</string>
+    <string name="gnl_edit_time_message">Type a time or pick one below.</string>
+    <string name="gnl_edit_time_now">Now</string>
+    <string name="gnl_edit_time_hour">Hour</string>
+    <string name="gnl_edit_time_minute">Minute</string>
+    <string name="gnl_edit_time_hour_hint">HH</string>
+    <string name="gnl_edit_time_minute_hint">MM</string>
+    <string name="gnl_edit_time_invalid">Enter a time between 00:00 and 23:59</string>
+</resources>
